@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A single unit square attains side one only, which fails the strict size test.",
+      "clause": "lower",
+      "conclusion": "Every feasible tile count must meet the stated lower endpoint.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Every feasible tile count must meet the stated lower endpoint.",
+      "dependencies": "The same theorem caps the two tile side at one and gives a strictly larger three tile side.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Theorem 1.2 of arXiv 2601.16535v3 gives a three tile side equal to the square root of the golden ratio.",
+      "quantifiers": "All feasible counts at order one have the lower bound and there exists a three tile cover.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Every feasible tile count must meet the stated lower endpoint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A single unit square attains side one only, which fails the strict size test.",
+      "clause": "upper",
+      "conclusion": "The existence assertion supplies a cover at the claimed upper count.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The existence assertion supplies a cover at the claimed upper count.",
+      "dependencies": "The same theorem caps the two tile side at one and gives a strictly larger three tile side.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Theorem 1.2 of arXiv 2601.16535v3 gives a three tile side equal to the square root of the golden ratio.",
+      "quantifiers": "All feasible counts at order one have the lower bound and there exists a three tile cover.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The existence assertion supplies a cover at the claimed upper count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A single unit square attains side one only, which fails the strict size test.",
+      "clause": "side",
+      "conclusion": "The selected real side length strictly exceeds the integer order.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The selected real side length strictly exceeds the integer order.",
+      "dependencies": "The same theorem caps the two tile side at one and gives a strictly larger three tile side.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Theorem 1.2 of arXiv 2601.16535v3 gives a three tile side equal to the square root of the golden ratio.",
+      "quantifiers": "All feasible counts at order one have the lower bound and there exists a three tile cover.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The selected real side length strictly exceeds the integer order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A single unit square attains side one only, which fails the strict size test.",
+      "clause": "tiles",
+      "conclusion": "Each pair of direction coordinates has squared norm one.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Each pair of direction coordinates has squared norm one.",
+      "dependencies": "The same theorem caps the two tile side at one and gives a strictly larger three tile side.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Theorem 1.2 of arXiv 2601.16535v3 gives a three tile side equal to the square root of the golden ratio.",
+      "quantifiers": "All feasible counts at order one have the lower bound and there exists a three tile cover.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Each pair of direction coordinates has squared norm one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5ff93f731d1454bef7c5b596fc3db05864eec6e5e06499452d66e663d7e8bd43",
+  "repository": "lean4human/L4H-20261216-232551-51B4-SoiferSquareCoverOrderOne",
+  "reviewer_operation": "site-review-bAOIS8sEtDLs3FRBzFO41tSuL2HzbC8hSuDeIZJVYTE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All feasible counts at order one have the lower bound and there exists a three tile cover. The same theorem caps the two tile side at one and gives a strictly larger three tile side. A single unit square attains side one only, which fails the strict size test.",
+  "source_digest": "e520a998ae1ddb44a1992a116116be8f2f3ef70d682a694ff30b2f573b3652b5",
+  "target_id": "proposition"
+}
