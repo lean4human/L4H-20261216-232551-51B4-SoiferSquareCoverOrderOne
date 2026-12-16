@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232551-51B4-SoiferSquareCoverOrderOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7e038b7309fbf2b26f9dcfa04505404cad992e903e7a0e1aa26de46fcbad4101",
+      "source": {
+        "revision": "22d4f2f14d7c4882df896917baf9b003d9dea7d1",
+        "path": "README.md",
+        "sha256": "e520a998ae1ddb44a1992a116116be8f2f3ef70d682a694ff30b2f573b3652b5",
+        "authors": [
+          "Alexander Soifer"
+        ],
+        "locator": "Open Problem Garden, node 37327, Discussion, first order",
+        "prior_credit": "Alexander Soifer lists this minimum on page 383. Dósa, Lángi and Tuza give full proofs for two and three tiles in Theorem 1.2, including coverage of the whole square."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\Pi(n)$ be the minimum number of unit squares covering a square of some side $L>n$. Then $\\Pi (1)=3$.",
+          "title": "Three unit squares for a square of side just above one",
+          "value": "At order 1, fewer than 3 tiles cannot suffice and 3 suffice."
+        },
+        "zh": {
+          "statement": "记 $\\Pi(n)$ 为覆盖某个边长 $L>n$ 的正方形所需的最少单位正方形数。则 $\\Pi (1)=3$。",
+          "title": "覆盖边长略大于一的正方形最少需要三块",
+          "value": "在第 1 阶，少于 3 块无法覆盖，3 块可以覆盖。"
+        }
+      }
+    }
+  }
 }
